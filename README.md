@@ -21,6 +21,11 @@ QMK is pinned to commit
 workflow. Both halves use the same `.hex`; with the retained stock Sofle
 handedness detection, connect USB to the physical left half.
 
+The language, app launcher, window, and Unicode keys need apps and settings on
+the computer. See
+[`keyboard-host-tools`](https://github.com/andrewxhc/keyboard-host-tools#readme)
+for the full list, including the build and flashing tools.
+
 See [PORTING.md](PORTING.md) for the physical mapping, behavior inventory,
 reference review, compromises, recovery procedure, and validated local build
 command.
